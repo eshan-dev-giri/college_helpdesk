@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "556906429092",
+    "project_id": "collegehelpdeskapp",
+    "storage_bucket": "collegehelpdeskapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556906429092:android:6f2ddc7be1d23d85ff0431",
+        "android_client_info": {
+          "package_name": "com.example.college_helpdesk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "556906429092-5ujpjopbdncngrvor3akhseri57gftnh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.college_helpdesk",
+            "certificate_hash": "df1123144149c15841675c9db8b841f8069f40aa"
+          }
+        },
+        {
+          "client_id": "556906429092-kemk4adcl78fv43i9qg8ulhcp26ll75u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa3IXFBE6tgLg7P-lWv9LMhA1I-ssutmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "556906429092-kemk4adcl78fv43i9qg8ulhcp26ll75u.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "556906429092-5ose8e7u209kankemjho2o72bbb87d4q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.collegeHelpdesk"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
